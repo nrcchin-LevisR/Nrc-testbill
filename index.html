@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NRC Workspace</title>
+<!doctype html><html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NRC Workspace</title>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
 <style>
@@ -76,12 +76,51 @@ th{font-size:12.5px;color:#c4cbe6}td{font-size:14.5px;padding:14px 15px;color:#f
 .lart{position:absolute;inset:0;width:100%;height:100%}.lleft>:not(.lart){position:relative;z-index:1}.lchip{width:38px;height:38px;border-radius:11px;background:#fff;padding:3px;display:grid;place-items:center}.lchip img{width:100%}
 #login{background:radial-gradient(circle at 20% 20%,rgba(37,99,235,.45),transparent 45%),radial-gradient(circle at 85% 85%,rgba(34,211,238,.25),transparent 50%),#050b1f}
 .lcard .field label{color:#4a5468}
+
+/* ===== Themes + custom accent colour ===== */
+:root{--ac:#2f5fd0;--ac2:#5b86e0}
+.btn,.nav button.active,.nav button:hover,.uav{background:linear-gradient(135deg,var(--ac),var(--ac2))}
+.btn{box-shadow:0 6px 16px color-mix(in srgb,var(--ac) 38%,transparent)}.btn.alt{box-shadow:none}
+.link{color:color-mix(in srgb,var(--ac) 55%,white)}
+td{padding:13px 7px}th{padding-left:7px;padding-right:7px}.iconbtn{padding:6px 8px;font-size:12.5px}.side{overflow:auto}
+.seg{display:flex;gap:6px}.seg button{flex:1;padding:6px;border-radius:8px;border:1px solid rgba(255,255,255,.22);background:transparent;color:#cfd6ee;cursor:pointer;font:inherit;font-size:12.5px}.seg button.on{background:var(--ac);border-color:var(--ac);color:#fff}
+.sw{display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin-bottom:4px}.sw button{width:22px;height:22px;border-radius:50%;border:2px solid transparent;cursor:pointer;padding:0}.sw button.on{border-color:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.25)}.look .sw input{width:26px;height:26px;padding:0;border:0;background:none;cursor:pointer}
+html[data-theme=light]{--ink:#1c2740;--muted:#6b7690;--line:#e8ecf3}
+html[data-theme=light] body{background:#eef1f8;color:var(--ink)}
+html[data-theme=light] body::before{background:radial-gradient(circle at 8% 4%,color-mix(in srgb,var(--ac) 20%,transparent),transparent 40%),radial-gradient(circle at 94% 96%,rgba(45,212,191,.2),transparent 45%),#eef1f8}
+html[data-theme=light] .side{background:linear-gradient(180deg,#0f172a,#1b2744);border:0;box-shadow:0 14px 40px rgba(15,23,42,.25);-webkit-backdrop-filter:none;backdrop-filter:none;--line:rgba(255,255,255,.12);--muted:#aab3cf}
+html[data-theme=light] .glass{display:none}
+html[data-theme=light] .card{background:#fff;border:1px solid #e6eaf2;box-shadow:0 8px 28px rgba(30,50,90,.07);-webkit-backdrop-filter:none;backdrop-filter:none}
+html[data-theme=light] .modal{background:#fff;border:1px solid #e6eaf2;box-shadow:0 30px 80px rgba(15,23,42,.3);color:var(--ink)}
+html[data-theme=light] .modalbg{background:rgba(15,23,42,.45)}
+html[data-theme=light] h2,html[data-theme=light] .toolbar h2,html[data-theme=light] .card b,html[data-theme=light] .welcome h1,html[data-theme=light] .modal h2{color:var(--ink);text-shadow:none}
+html[data-theme=light] td{color:#27324d;border-top-color:#eef1f6}html[data-theme=light] th{color:#7a859d}
+html[data-theme=light] tr:hover td{background:#f5f7fc}
+html[data-theme=light] .statnum{color:var(--ink)!important}html[data-theme=light] .stathead{color:var(--muted)}
+html[data-theme=light] .field label{color:#4a5670}
+html[data-theme=light] .iconbtn,html[data-theme=light] input,html[data-theme=light] select,html[data-theme=light] textarea{background:#fff;border:1px solid #d9dfeb;color:var(--ink);color-scheme:light}
+html[data-theme=light] .look input{background:none;border:0}html[data-theme=light] .look .sw input{background:none}
+html[data-theme=light] input::placeholder{color:#9aa5bb}html[data-theme=light] select option{background:#fff;color:#1c2740}
+html[data-theme=light] .btn.alt{background:#fff;color:var(--ink);border:1px solid #d9dfeb}
+html[data-theme=light] .link{color:var(--ac)}
+html[data-theme=light] .paid{background:#dcfce7;color:#15803d}html[data-theme=light] .pending{background:#fef3c7;color:#b45309}
+html[data-theme=light] .detail{background:#f4f6fb}html[data-theme=light] .detail small{color:var(--muted)}html[data-theme=light] .detail b{color:var(--ink)}
+html[data-theme=light] .notice{background:#eef3ff;color:#2b3f73;border-color:#d5e0fb}
+html[data-theme=light] .field .chip{background:#f1f4fa;color:var(--ink)}html[data-theme=light] .x{background:#eef1f7;color:#4a5670}
+html[data-theme=light] .donut:after{background:#fff}html[data-theme=light] .donut span{color:var(--ink)}
+html[data-theme=light] .legend div:nth-child(1){color:#15a06b!important}html[data-theme=light] .legend div:nth-child(2){color:#d98a0b!important}
+html[data-theme=light] .uchip{background:#fff;border-color:#e6eaf2;box-shadow:0 4px 14px rgba(30,50,90,.08)}html[data-theme=light] .uchip b{color:var(--ink)}
+html[data-theme=light] .grid .card:nth-child(4n+1){background:linear-gradient(135deg,#e4e8ff,#fbe4f1)}
+html[data-theme=light] .grid .card:nth-child(4n+2){background:linear-gradient(135deg,#d3f4fb,#d5f7e6)}
+html[data-theme=light] .grid .card:nth-child(4n+3){background:linear-gradient(135deg,#fff0d6,#ffe1e6)}
+html[data-theme=light] .grid .card:nth-child(4n+4){background:#fff}
+html[data-theme=light] .side b,html[data-theme=light] .side .brand b{color:#fff}html[data-theme=light] .side .link{color:#9fc0ff}html[data-theme=light] .side .avatar{background:rgba(255,255,255,.14);color:#fff}
 @media print{body::before{display:none}body{background:#fff}.app{display:none}}
 </style></head><body>
 <div id="login" style="display:flex"><div class="lcard"><div class="lleft"><svg class="lart" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".4"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><circle cx="300" cy="125" r="105" fill="url(#lg1)"/><circle cx="300" cy="125" r="150" fill="none" stroke="#fff" stroke-opacity=".2"/><circle cx="300" cy="125" r="195" fill="none" stroke="#fff" stroke-opacity=".1"/><path d="M-20 330C90 255 170 405 300 330S420 290 440 320V520H-20Z" fill="url(#lg1)" opacity=".45"/><path d="M-20 385C80 330 180 455 300 392S420 362 440 382" fill="none" stroke="#fff" stroke-opacity=".28"/></svg><div class="llogo" style="display:flex;align-items:center;gap:10px"><span class="lchip"><img src="logo.png" alt="" onerror="this.parentNode.style.display='none'"></span>NRC Workspace</div><div class="ltxt"><h2>SERVICE ORDERS,<br>ALL IN ONE PLACE.</h2><p>Sign in to create SOs, track payments and follow up with customers.</p></div></div><form id="lf" class="lright"><h1>WELCOME BACK</h1><p class="sub" style="margin:0">Welcome back! Please enter your details.</p><div class="field"><label>Email</label><input name="e" type="email" placeholder="Enter your email" required></div><div class="field"><label>Password</label><div class="pw"><input name="p" type="password" placeholder="Enter your password" required><span onclick="const i=this.previousElementSibling;i.type=i.type==='password'?'text':'password';this.textContent=i.type==='password'?'Show':'Hide'">Show</span></div></div><button class="btn lbtn">Sign in</button><div id="lerr" class="sub" style="color:#bb4545"></div></form></div></div>
 <div class="app hide" id="app"><aside class="side"><div class="brand"><div class="logo"><img src="logo.png" onerror="this.replaceWith('N')"></div><div><b>NRC Workspace</b><small>SERVICE ORDERS</small></div></div><nav class="nav">
 <button data-p="dashboard" onclick="nav('dashboard')">Dashboard</button><button data-p="so" onclick="nav('so')">SO Records</button><button data-p="customers" onclick="nav('customers')">Customers</button><button data-p="staff" onclick="nav('staff')">Staff Records</button><div class="label">ADMIN</div><button class="a" data-p="archive" onclick="nav('archive')">Archive</button><button class="a" data-p="activity" onclick="nav('activity')">Activity History</button><button class="a" data-p="users" onclick="nav('users')">Users</button></nav>
-<div class="look"><label>Glass: clear ↔ solid</label><input type="range" min="10" max="90" id="rga" oninput="look('ga',this.value/100)"><label>Background: bright ↔ dark</label><input type="range" min="0" max="85" id="rdim" oninput="look('dim',this.value/100)"></div><div class="profile"><div class="avatar">●</div><div><b id="who"></b><small class="muted" style="display:block" id="role"></small><a class="link" onclick="sb.auth.signOut().then(boot)">Sign out</a></div></div></aside><main><div class="topbar"><div class="uchip"><div class="uav" id="uav"></div><div><b id="uwho"></b><small id="urole"></small></div></div></div><div id="view"></div></main></div>
+<div class="look"><label>Theme</label><div class="seg"><button type="button" data-t="light" onclick="look('theme','light')">Light</button><button type="button" data-t="dark" onclick="look('theme','dark')">Dark</button></div><label>Accent color</label><div class="sw" id="sw"></div><div class="glass"><label>Glass: clear ↔ solid</label><input type="range" min="10" max="90" id="rga" oninput="look('ga',this.value/100)"><label>Background: bright ↔ dark</label><input type="range" min="0" max="85" id="rdim" oninput="look('dim',this.value/100)"></div></div><div class="profile"><div class="avatar">●</div><div><b id="who"></b><small class="muted" style="display:block" id="role"></small><a class="link" onclick="sb.auth.signOut().then(boot)">Sign out</a></div></div></aside><main><div class="topbar"><div class="uchip"><div class="uav" id="uav"></div><div><b id="uwho"></b><small id="urole"></small></div></div></div><div id="view"></div></main></div>
 <div class="modalbg" id="modal"><div class="modal"><div class="modalhead"><h2 id="mt"></h2><button class="x" onclick="cm()">✕</button></div><div id="mc"></div></div></div>
 <div id="printArea"></div>
 <script>
@@ -189,9 +228,12 @@ $('#mc').innerHTML=`<div class="sub" style="margin:0 0 8px">CUSTOMER</div><div c
 <div class="sub" style="margin:16px 0 8px">SERVICE ORDER</div><div class="detailgrid">${d('Date',s.so_date)}${d('Status',s.status)}${d('Technician(s)',s.worker)}${d('Issued by',ib(s))}${d('Invoice No.',s.invoice_no)}${d('Payment',[s.pay_method,s.payment_date].filter(Boolean).join(' · '))}<div class="detail" style="grid-column:1/-1"><small>Service covered</small><b>${esc((s.covered||[]).join(', ')||'—')}</b></div></div>
 ${th(['Item','Qty','Price','Amount'])}${s.items.map(i=>`<tr><td>${esc(i.d)}</td><td>${i.q}</td><td>${rm(i.p)}</td><td>${rm(i.q*i.p)}</td></tr>`).join('')}<tr><td colspan=3 align=right><b>Total</b></td><td><b>${rm(s.total)}</b></td></tr>${te}${s.remarks?`<div class="notice">${esc(s.remarks)}</div>`:''}
 <div class="actions"><button class="btn alt" onclick="stmt('${c.id}')">Customer statement</button><button class="btn alt" onclick="cm();pso('${s.id}')">PDF bill</button><button class="btn" onclick="sof('${s.id}')">Edit</button></div>`;om()}
+const DEF={theme:'light',ac:'#2f5fd0'},SWC=['#2f5fd0','#0d9488','#16a34a','#ea580c','#e11d48','#7c3aed'];
 const LK=(()=>{try{return JSON.parse(localStorage.getItem('look'))||{}}catch(e){return{}}})();
 function look(k,v){LK[k]=v;try{localStorage.setItem('look',JSON.stringify(LK))}catch(e){}applyLook()}
-function applyLook(){const r=document.documentElement.style;r.setProperty('--ga',LK.ga??.55);r.setProperty('--dim',LK.dim??.5);$('#rga').value=(LK.ga??.55)*100;$('#rdim').value=(LK.dim??.5)*100}
+function applyLook(){const r=document.documentElement,t=LK.theme||DEF.theme,ac=LK.ac||DEF.ac;r.dataset.theme=t;r.style.setProperty('--ga',LK.ga??.55);r.style.setProperty('--dim',LK.dim??.5);r.style.setProperty('--ac',ac);r.style.setProperty('--ac2','color-mix(in srgb,'+ac+' 72%,white)');$('#rga').value=(LK.ga??.55)*100;$('#rdim').value=(LK.dim??.5)*100;
+const sw=$('#sw');if(!sw.children.length)sw.innerHTML=SWC.map(c=>`<button type="button" data-c="${c}" style="background:${c}" onclick="look('ac','${c}')"></button>`).join('')+'<input type="color" id="rac" title="Custom color" oninput="look(\'ac\',this.value)">';
+sw.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.c===ac));$('#rac').value=ac;document.querySelectorAll('.seg button').forEach(b=>b.classList.toggle('on',b.dataset.t===t))}
 applyLook();
 async function del(id){const s=SO.find(x=>x.id===id);if(!isAdmin()||!s.archived)return;
 if(prompt('This cannot be undone.\nType the SO number ('+s.so_no+') to delete it permanently:')!==s.so_no)return;
